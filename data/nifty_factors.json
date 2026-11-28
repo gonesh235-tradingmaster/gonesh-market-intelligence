@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T13:24:53.983686+00:00",
+  "updated_utc": "2026-11-28T21:09:37.532748+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
     "sp500": {
@@ -81,17 +81,17 @@
       "previous_close": 3651.4,
       "change": 17.1,
       "change_percent": 0.47,
-      "day_high": 3711.9,
+      "day_high": 3712.8,
       "day_low": 3578.8,
       "currency": "USD",
       "market_state": ""
     }
   },
   "dxy": {
-    "value": 104.01,
+    "value": 104.03,
     "previous_close": 104.32,
-    "change": -0.31,
-    "change_percent": -0.29,
+    "change": -0.28,
+    "change_percent": -0.27,
     "day_high": 104.06,
     "day_low": 103.64,
     "currency": "USD",
