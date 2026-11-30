@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2026-11-30T00:48:28.212628+00:00",
+  "updated_utc": "2026-11-30T09:06:55.386322+00:00",
   "source": "Computed from NIFTY + BTC",
-  "score": -2,
+  "score": 10,
   "label": "NEUTRAL",
-  "explanation": "Global mood is neutral (score -2). NIFTY: NIFTY down 0.75% • US markets up 1.38% | BTC: BTC up 1.41% in 24h • Funding elevated (0.666%) — longs overheated",
+  "explanation": "Global mood is neutral (score +10). NIFTY: NIFTY up 2.24% • US markets up 1.38% | BTC: BTC up 1.30% in 24h • Funding elevated (0.125%) — longs overheated",
   "components": [
     {
       "asset": "NIFTY",
-      "score": -2,
+      "score": 20,
       "weight": 0.5
     },
     {
