@@ -1,49 +1,196 @@
 {
-  "updated_utc": "2026-12-03T10:46:48.114231+00:00",
+  "updated_utc": "2026-12-04T07:16:25.412598+00:00",
   "source": "RSS feeds",
-  "count": 40,
+  "count": 32,
   "items": [
     {
-      "source": "MarketWatch",
-      "title": "Why Salesforce’s stock is falling hard in the wake of earnings",
-      "link": "https://www.marketwatch.com/story/why-salesforces-stock-is-falling-hard-in-the-wake-of-earnings-f539efc6?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 10:38:00 GMT",
-      "ts": 1796294280
-    },
-    {
-      "source": "CoinDesk",
-      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
-      "link": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000",
-      "published": "Thu, 03 Dec 2026 10:27:34 +0000",
-      "ts": 1796293654
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 06:00:00 +0000",
+      "ts": 1796364000
     },
     {
       "source": "Investing Crypto",
-      "title": "Bitcoin slumps to two-year low as AI warnings rattle crypto market",
+      "title": "Bitcoin slumps to 28-mth low as AI security risks, rate fears weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slumps-to-28mth-low-as-ai-security-risks-rate-fears-weigh-5066163",
+      "published": "2026-12-04 05:28:41",
+      "ts": 1796362121
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon",
+      "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
+      "published": "2026-12-04 05:10:38",
+      "ts": 1796361038
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "link": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 04:52:59 +0000",
+      "ts": 1796359979
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
+      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 02:34:00 GMT",
+      "ts": 1796351640
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 01:45:00 GMT",
+      "ts": 1796348700
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 01:30:00 GMT",
+      "ts": 1796347800
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "link": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 04 Dec 2026 00:37:19 +0000",
+      "ts": 1796344639
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia’s Jensen Huang is under fire and AI volatility is rising. Here’s how exposed the S&P 500 really is.",
+      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+      "published": "Fri, 04 Dec 2026 00:17:00 GMT",
+      "ts": 1796343420
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
+      "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 23:23:00 GMT",
+      "ts": 1796340180
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 23:15:00 GMT",
+      "ts": 1796339700
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 23:00:00 GMT",
+      "ts": 1796338800
+    },
+    {
+      "source": "MarketWatch",
+      "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
+      "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
+      "published": "Thu, 03 Dec 2026 22:45:00 GMT",
+      "ts": 1796337900
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin pares losses, rebounding slightly after tumbling to lowest since Feb 2024",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slides-to-56k-as-rate-hike-fears-quash-crypto-appetite-5063388",
-      "published": "2026-12-03 10:16:10",
-      "ts": 1796292970
+      "published": "2026-12-03 22:38:21",
+      "ts": 1796337501
     },
     {
-      "source": "MarketWatch",
-      "title": "‘The Hunting Wives’ star Malin Akerman on the private disco in her new Connecticut home",
-      "link": "https://www.marketwatch.com/story/the-hunting-wives-star-malin-akerman-on-the-private-disco-in-her-new-connecticut-home-1745fe0f?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 10:01:00 GMT",
-      "ts": 1796292060
+      "source": "Cointelegraph",
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "link": "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 22:27:13 +0000",
+      "ts": 1796336833
     },
     {
-      "source": "CoinDesk",
-      "title": "Live updates: Bitcoin nosedives below $53,000 as U.S. issues quantum warning",
-      "link": "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto",
-      "published": "Thu, 03 Dec 2026 10:00:49 +0000",
-      "ts": 1796292049
+      "source": "Cointelegraph",
+      "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+      "link": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 22:10:02 +0000",
+      "ts": 1796335802
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 21:58:24 +0000",
+      "ts": 1796335104
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Dollar on five-day win streak, yen on watch after Bessent and Katayama call",
+      "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
+      "published": "2026-12-03 21:38:43",
+      "ts": 1796333923
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 21:09:19 +0000",
+      "ts": 1796332159
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Nvidia CEO tells Senate he believes company’s chips are being smuggled to China",
+      "link": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 03 Dec 2026 20:19:09 +0000",
+      "ts": 1796329149
     },
     {
       "source": "Investing Crypto",
-      "title": "Bitcoin Falls 10% In Bearish Trade",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-10-in-bearish-trade-5063770",
-      "published": "2026-12-03 09:53:00",
-      "ts": 1796291580
+      "title": "XRP Falls 10% In Selloff",
+      "link": "https://www.investing.com/news/cryptocurrency-news/xrp-falls-10-in-selloff-5065208",
+      "published": "2026-12-03 18:23:03",
+      "ts": 1796322183
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Margex Launches $1M Tether Gold (XAUt) Airdrop Campaign Running Through December 18",
+      "link": "https://www.investing.com/news/cryptocurrency-news/margex-launches-1m-tether-gold-xaut-airdrop-campaign-running-through-december-18-5065013",
+      "published": "2026-12-03 15:47:56",
+      "ts": 1796312876
+    },
+    {
+      "source": "Investing Forex",
+      "title": "U.S. yields ease off 2-week peaks as Tech fatigue draws safe-haven bids",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674",
+      "published": "2026-12-03 13:36:34",
+      "ts": 1796304994
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "SimpleSwap Launches Investor Diary: a Free Portfolio Diary for Self-Custody Wallets",
+      "link": "https://www.investing.com/news/cryptocurrency-news/simpleswap-launches-investor-diary-a-free-portfolio-diary-for-selfcustody-wallets-5064253",
+      "published": "2026-12-03 12:43:27",
+      "ts": 1796301807
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitrue Research December Outlook Finds XRP Funds Held Firm in Sell-Off",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-research-december-outlook-finds-xrp-funds-held-firm-in-selloff-5064254",
+      "published": "2026-12-03 12:43:27",
+      "ts": 1796301807
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Cardano Falls 11% In Bearish Trade",
+      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-falls-11-in-bearish-trade-5064101",
+      "published": "2026-12-03 12:11:55",
+      "ts": 1796299915
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Ethereum Falls 10% In Selloff",
+      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-falls-10-in-selloff-5064090",
+      "published": "2026-12-03 12:10:00",
+      "ts": 1796299800
     },
     {
       "source": "Investing Forex",
@@ -53,207 +200,11 @@
       "ts": 1796291049
     },
     {
-      "source": "Investing Crypto",
-      "title": "EOS Falls 10% In Rout",
-      "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-10-in-rout-5063757",
-      "published": "2026-12-03 09:41:01",
-      "ts": 1796290861
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Cybersecurity stocks jump, bitcoin slumps, after Big Tech warns on encryption danger",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 09:31:00 GMT",
-      "ts": 1796290260
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
-      "link": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 09:13:18 +0000",
-      "ts": 1796289198
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Euro yields steady near 2-week highs as hawkish signals lock in Dec hike",
-      "link": "https://www.investing.com/news/forex-news/euro-yields-steady-near-2week-highs-as-hawkish-signals-lock-in-dec-hike-5063674",
-      "published": "2026-12-03 09:07:32",
-      "ts": 1796288852
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
-      "link": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
-      "published": "Thu, 03 Dec 2026 08:56:27 +0000",
-      "ts": 1796288187
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-      "link": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 08:21:03 +0000",
-      "ts": 1796286063
-    },
-    {
-      "source": "CoinDesk",
-      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-      "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-      "published": "Thu, 03 Dec 2026 07:28:07 +0000",
-      "ts": 1796282887
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
-      "link": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
-      "published": "Thu, 03 Dec 2026 06:46:21 +0000",
-      "ts": 1796280381
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 06:00:00 +0000",
-      "ts": 1796277600
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
-      "link": "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 05:46:06 +0000",
-      "ts": 1796276766
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
-      "link": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces",
-      "published": "Thu, 03 Dec 2026 05:45:09 +0000",
-      "ts": 1796276709
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Trump Media gave its bitcoin lender the right to sell coins backing a $200 million loan",
-      "link": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-      "published": "Thu, 03 Dec 2026 05:14:43 +0000",
-      "ts": 1796274883
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Beyond Bitcoin: These large-cap cryptos are at heavy discounts heading into 2027",
-      "link": "https://www.investing.com/news/cryptocurrency-news/beyond-bitcoin-these-largecap-cryptos-are-at-heavy-discounts-heading-into-2027-93CH-5063265",
-      "published": "2026-12-03 05:08:25",
-      "ts": 1796274505
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Should I move up my wedding just to get on my fiancé’s health insurance, or will that make it less special?",
-      "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 05:01:00 GMT",
-      "ts": 1796274060
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Thanks to Warren Buffett, I found three ‘magic beans’ for my financial independence",
-      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 04:36:00 GMT",
-      "ts": 1796272560
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Dollar hits 20-mth high on rate hike bets; yen on intervention watch",
-      "link": "https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219",
-      "published": "2026-12-03 04:34:23",
-      "ts": 1796272463
-    },
-    {
-      "source": "CoinDesk",
-      "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
-      "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
-      "published": "Thu, 03 Dec 2026 04:32:15 +0000",
-      "ts": 1796272335
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 03:45:00 GMT",
-      "ts": 1796269500
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 03:30:00 GMT",
-      "ts": 1796268600
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "California becomes 14th state to sue Kalshi over sports contracts",
-      "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 03 Dec 2026 01:41:54 +0000",
-      "ts": 1796262114
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Snowflake’s stock pops as blowout sales forecast outweighs earnings miss",
-      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
-      "published": "Thu, 03 Dec 2026 01:06:00 GMT",
-      "ts": 1796259960
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
-      "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 23:19:29 +0000",
-      "ts": 1796253569
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin languishes below $60k as December’s positive start fades out",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428",
-      "published": "2026-12-02 22:32:21",
-      "ts": 1796250741
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-      "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 22:04:48 +0000",
-      "ts": 1796249088
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
-      "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 02 Dec 2026 21:46:10 +0000",
-      "ts": 1796247970
-    },
-    {
       "source": "Investing Forex",
       "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
       "link": "https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338",
       "published": "2026-12-02 20:42:06",
       "ts": 1796244126
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "BDAG Community Establishes Independent Blockchain Operations and Completes Major Mainnet Upgrade Following BlockDAG Split",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bdag-community-establishes-independent-blockchain-operations-and-completes-major-mainnet-upgrade-following-blockdag-split-5062405",
-      "published": "2026-12-02 19:58:28",
-      "ts": 1796241508
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "The Sandbox Studio Launches, Enabling Creators to Turn Prototypes Into Published Monetizable Multiplayer Games",
-      "link": "https://www.investing.com/news/cryptocurrency-news/the-sandbox-studio-launches-enabling-creators-to-turn-prototypes-into-published-monetizable-multiplayer-games-5062057",
-      "published": "2026-12-02 15:50:09",
-      "ts": 1796226609
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "BTCC Gives Back to Community by Putting Messi-Signed Memorabilia Up for Grabs in \"Refer Like a Legend\"",
-      "link": "https://www.investing.com/news/cryptocurrency-news/btcc-gives-back-to-community-by-putting-messisigned-memorabilia-up-for-grabs-in-refer-like-a-legend-5061924",
-      "published": "2026-12-02 14:49:13",
-      "ts": 1796222953
     },
     {
       "source": "Investing Forex",
@@ -275,13 +226,6 @@
       "link": "https://www.investing.com/news/forex-news/usdjpy-tops-160-with-no-intervention-citi-eyes-164-trigger-93CH-5061352",
       "published": "2026-12-02 12:37:45",
       "ts": 1796215065
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Sterling today: Pound steady as firm U.S. rates keep dollar bid",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-firm-us-rates-keep-dollar-bid-5060821",
-      "published": "2026-12-02 09:54:09",
-      "ts": 1796205249
     }
   ]
 }
