@@ -1,14 +1,84 @@
 {
-  "updated_utc": "2026-12-05T13:28:43.736236+00:00",
+  "updated_utc": "2026-12-05T21:26:12.344600+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
     {
+      "source": "Investing Crypto",
+      "title": "Bitcoin stays down 11% near lowest since Jan 2024 as quantum fears weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+      "published": "2026-12-05 20:25:50",
+      "ts": 1796502350
+    },
+    {
       "source": "MarketWatch",
-      "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-      "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:24:00 GMT",
-      "ts": 1796477040
+      "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 20:00:00 GMT",
+      "ts": 1796500800
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 19:00:00 GMT",
+      "ts": 1796497200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 18:01:00 GMT",
+      "ts": 1796493660
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 18:00:00 GMT",
+      "ts": 1796493600
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 16:30:00 GMT",
+      "ts": 1796488200
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 16:16:00 GMT",
+      "ts": 1796487360
+    },
+    {
+      "source": "MarketWatch",
+      "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 16:01:00 GMT",
+      "ts": 1796486460
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 14:31:00 +0000",
+      "ts": 1796481060
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 05 Dec 2026 14:23:00 +0000",
+      "ts": 1796480580
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "published": "Sat, 05 Dec 2026 13:31:00 GMT",
+      "ts": 1796477460
     },
     {
       "source": "Investing Forex",
@@ -16,62 +86,6 @@
       "link": "https://www.investing.com/news/forex-news/bitcoin-down-138-at-41399-5068949",
       "published": "2026-12-05 13:18:22",
       "ts": 1796476702
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin plunges to lowest since Jan 2024 as quantum fears spark liquidations",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
-      "published": "2026-12-05 13:16:46",
-      "ts": 1796476606
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
-      "link": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:16:00 GMT",
-      "ts": 1796476560
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
-      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:16:00 GMT",
-      "ts": 1796476560
-    },
-    {
-      "source": "MarketWatch",
-      "title": "How to invest your retirement account like Warren Buffett",
-      "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:14:00 GMT",
-      "ts": 1796476440
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Why has the stock market’s most famous predictor failed?",
-      "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:14:00 GMT",
-      "ts": 1796476440
-    },
-    {
-      "source": "MarketWatch",
-      "title": "What it’s like to study abroad — 40 years after graduating from college",
-      "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:13:00 GMT",
-      "ts": 1796476380
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Don’t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
-      "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:08:00 GMT",
-      "ts": 1796476080
-    },
-    {
-      "source": "MarketWatch",
-      "title": "What Warren Buffett can teach families about estate planning",
-      "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "published": "Sat, 05 Dec 2026 13:08:00 GMT",
-      "ts": 1796476080
     },
     {
       "source": "Investing Crypto",
@@ -130,13 +144,6 @@
       "ts": 1796424120
     },
     {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 22:28:34 +0000",
-      "ts": 1796423314
-    },
-    {
       "source": "Investing Forex",
       "title": "Dollar retreats after US jobs data but gained for sixth straight week",
       "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
@@ -177,13 +184,6 @@
       "link": "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 04 Dec 2026 20:39:45 +0000",
       "ts": 1796416785
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
-      "link": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 04 Dec 2026 20:15:03 +0000",
-      "ts": 1796415303
     },
     {
       "source": "Investing Forex",
