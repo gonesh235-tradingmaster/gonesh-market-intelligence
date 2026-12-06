@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T02:32:48.778424+00:00",
+  "updated_utc": "2026-12-06T10:48:08.168233+00:00",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENSEI",
   "data": {
@@ -11,7 +11,7 @@
     "day_low": 25457.15,
     "currency": "INR",
     "market_state": "",
-    "mood_score": -7,
+    "mood_score": -5,
     "mood_reason": "NIFTY down 1.73% • US 10Y yield rising sharply • Crude oil falling"
   }
 }
