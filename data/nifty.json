@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-08T08:07:04.019913+00:00",
+  "updated_utc": "2026-12-08T20:20:05.338426+00:00",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENSEI",
   "data": {
-    "value": 25982.2,
+    "value": 25935.35,
     "previous_close": 25670.0,
-    "change": 312.2,
-    "change_percent": 1.22,
+    "change": 265.35,
+    "change_percent": 1.03,
     "day_high": 26142.05,
     "day_low": 25873.95,
     "currency": "INR",
     "market_state": "",
-    "mood_score": 9,
-    "mood_reason": "NIFTY up 1.22% • US markets down 2.17% • Crude oil falling"
+    "mood_score": 7,
+    "mood_reason": "NIFTY up 1.03% • US markets down 2.51% • US 10Y yield falling"
   }
 }
