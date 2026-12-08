@@ -1,8 +1,99 @@
 {
-  "updated_utc": "2026-12-07T23:01:01.624176+00:00",
+  "updated_utc": "2026-12-08T08:07:05.222676+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+      "link": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 07:43:49 +0000",
+      "ts": 1796715829
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Asian currencies mixed as dollar firms; Aussie near one-year low after RBA holds",
+      "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
+      "published": "2026-12-08 06:40:59",
+      "ts": 1796712059
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "EOS Falls 16% In Selloff",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-16-in-selloff-5072556",
+      "published": "2026-12-08 06:03:02",
+      "ts": 1796709782
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 06:00:00 +0000",
+      "ts": 1796709600
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 05:57:10 +0000",
+      "ts": 1796709430
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Aussie dollar near 1-yr low after RBA hold; ANZ flags earlier easing risks",
+      "link": "https://www.investing.com/news/forex-news/aussie-dollar-near-1yr-low-after-rba-hold-anz-flags-earlier-easing-risks-5072488",
+      "published": "2026-12-08 04:59:25",
+      "ts": 1796705965
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 04:57:35 +0000",
+      "ts": 1796705855
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
+      "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 03:22:43 +0000",
+      "ts": 1796700163
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin rebound stalls at $47k with encryption upgrades, Fed in focus",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
+      "published": "2026-12-08 03:15:22",
+      "ts": 1796699722
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Tue, 08 Dec 2026 00:57:41 +0000",
+      "ts": 1796691461
+    },
+    {
+      "source": "MarketWatch",
+      "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+      "link": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 00:38:00 GMT",
+      "ts": 1796690280
+    },
+    {
+      "source": "MarketWatch",
+      "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+      "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+      "published": "Tue, 08 Dec 2026 00:27:00 GMT",
+      "ts": 1796689620
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "Mon, 07 Dec 2026 23:15:00 GMT",
+      "ts": 1796685300
+    },
     {
       "source": "Cointelegraph",
       "title": "Bitcoin treasury firms split on strategy amid market downturn",
@@ -74,74 +165,11 @@
       "ts": 1796678640
     },
     {
-      "source": "Cointelegraph",
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 21:21:48 +0000",
-      "ts": 1796678508
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
-      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 21:20:00 GMT",
-      "ts": 1796678400
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Why Meta’s stock is bucking the tech sector’s weakness and charming investors",
-      "link": "https://www.marketwatch.com/story/why-metas-stock-is-bucking-the-tech-sectors-weakness-and-charming-investors-1dd4ab0c?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 21:18:00 GMT",
-      "ts": 1796678280
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-      "published": "Mon, 07 Dec 2026 21:11:00 GMT",
-      "ts": 1796677860
-    },
-    {
       "source": "Investing Crypto",
       "title": "EOS Climbs 16% In Bullish Trade",
       "link": "https://www.investing.com/news/cryptocurrency-news/eos-climbs-16-in-bullish-trade-5071725",
       "published": "2026-12-07 20:46:01",
       "ts": 1796676361
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
-      "link": "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 20:21:25 +0000",
-      "ts": 1796674885
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 19:56:18 +0000",
-      "ts": 1796673378
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
-      "link": "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 18:29:37 +0000",
-      "ts": 1796668177
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin hovers below $50K as Tesla stock slides after SpaceX merger talks collapse",
-      "link": "https://cointelegraph.com/markets/bitcoin-hovers-below-50k-tesla-stock-drops-spacex-merger-breakdown?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 17:17:35 +0000",
-      "ts": 1796663855
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
-      "link": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Mon, 07 Dec 2026 16:52:29 +0000",
-      "ts": 1796662349
     },
     {
       "source": "Investing Forex",
@@ -179,25 +207,11 @@
       "ts": 1796648587
     },
     {
-      "source": "Investing Crypto",
-      "title": "Deutsche Bank explains why quantum computing isn’t Bitcoin’s only problem",
-      "link": "https://www.investing.com/news/cryptocurrency-news/deutsche-bank-explains-why-quantum-computing-isnt-bitcoins-only-problem-5070707",
-      "published": "2026-12-07 12:18:22",
-      "ts": 1796645902
-    },
-    {
       "source": "Investing Forex",
       "title": "Sterling today: Pound edges up as dollar eases before Fed",
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-edges-up-as-dollar-eases-before-fed-5070310",
       "published": "2026-12-07 10:30:01",
       "ts": 1796639401
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Litecoin Climbs 10% In Rally",
-      "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-rally-5069955",
-      "published": "2026-12-07 05:29:06",
-      "ts": 1796621346
     },
     {
       "source": "Investing Forex",
@@ -212,20 +226,6 @@
       "link": "https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151",
       "published": "2026-12-04 22:08:38",
       "ts": 1796422118
-    },
-    {
-      "source": "Investing Forex",
-      "title": "U.S. Treasury yields fall after shock payrolls contraction",
-      "link": "https://www.investing.com/news/forex-news/german-bunds-rally-toward-3rd-weekly-gain-on-ai-selloff-payrolls-caution-5066502",
-      "published": "2026-12-04 13:42:13",
-      "ts": 1796391733
-    },
-    {
-      "source": "Investing Forex",
-      "title": "What should forex traders watch as Fed and SNB decisions loom? UBS weighs in",
-      "link": "https://www.investing.com/news/forex-news/what-should-forex-traders-watch-as-fed-and-snb-decisions-loom-ubs-weighs-in-5067348",
-      "published": "2026-12-04 13:10:38",
-      "ts": 1796389838
     }
   ]
 }
