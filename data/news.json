@@ -1,105 +1,175 @@
 {
-  "updated_utc": "2026-12-10T07:54:29.437052+00:00",
+  "updated_utc": "2026-12-11T00:57:28.310280+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
     {
+      "source": "MarketWatch",
+      "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 00:16:00 GMT",
+      "ts": 1796948160
+    },
+    {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 06:00:00 +0000",
-      "ts": 1796882400
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 00:11:47 +0000",
+      "ts": 1796947907
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 23:32:00 GMT",
+      "ts": 1796945520
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+      "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 23:16:48 +0000",
+      "ts": 1796944608
     },
     {
       "source": "Investing Forex",
-      "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+      "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
-      "published": "2026-12-10 05:59:15",
-      "ts": 1796882355
+      "published": "2026-12-10 23:08:34",
+      "ts": 1796944114
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:45:00 GMT",
+      "ts": 1796942700
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:41:00 GMT",
+      "ts": 1796942460
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:26:00 GMT",
+      "ts": 1796941560
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:25:00 GMT",
+      "ts": 1796941500
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:15:00 GMT",
+      "ts": 1796940900
+    },
+    {
+      "source": "MarketWatch",
+      "title": "These investors didn’t blink when their retirement accounts fell 30%",
+      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "published": "Thu, 10 Dec 2026 22:13:00 GMT",
+      "ts": 1796940780
     },
     {
       "source": "Investing Crypto",
-      "title": "Bitcoin falls back below $50k as post-Fed rebound stalls; CPI data in focus",
+      "title": "Bitcoin dips to $47k as post-Fed rebound stalls; Inflation data edges lower",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-back-below-50k-as-postfed-rebound-stalls-5078075",
-      "published": "2026-12-10 03:22:50",
-      "ts": 1796872970
+      "published": "2026-12-10 22:12:23",
+      "ts": 1796940743
     },
     {
       "source": "Cointelegraph",
-      "title": "Hong Kong passes crypto tax break, courting funds and family offices",
-      "link": "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 03:03:46 +0000",
-      "ts": 1796871826
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "published": "Thu, 10 Dec 2026 02:00:00 GMT",
-      "ts": 1796868000
-    },
-    {
-      "source": "MarketWatch",
-      "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "published": "Thu, 10 Dec 2026 01:45:00 GMT",
-      "ts": 1796867100
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
-      "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
-      "published": "Thu, 10 Dec 2026 01:05:00 GMT",
-      "ts": 1796864700
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
-      "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
-      "published": "Thu, 10 Dec 2026 01:04:00 GMT",
-      "ts": 1796864640
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 21:51:43 +0000",
+      "ts": 1796939503
     },
     {
       "source": "Cointelegraph",
-      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 10 Dec 2026 01:03:24 +0000",
-      "ts": 1796864604
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
-      "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
-      "published": "Thu, 10 Dec 2026 01:03:00 GMT",
-      "ts": 1796864580
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
-      "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
-      "published": "Wed, 09 Dec 2026 23:24:00 GMT",
-      "ts": 1796858640
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 21:29:16 +0000",
+      "ts": 1796938156
     },
     {
       "source": "Cointelegraph",
-      "title": "Broadridge pilots stock tokenization for employee shareholders",
-      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 23:10:25 +0000",
-      "ts": 1796857825
+      "title": "US regulators push ahead with crypto rules before Democrats take control",
+      "link": "https://cointelegraph.com/news/us-regulators-push-crypto-rules-democrats-take-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 21:14:54 +0000",
+      "ts": 1796937294
     },
     {
-      "source": "MarketWatch",
-      "title": "Jensen Huang’s Nvidia pay is now just $1 — while his fellow executives get big bonuses if they stay on",
-      "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
-      "published": "Wed, 09 Dec 2026 22:52:00 GMT",
-      "ts": 1796856720
+      "source": "Cointelegraph",
+      "title": "Ethereum weighs greater power for large validators to counter quantum threats",
+      "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 20:52:35 +0000",
+      "ts": 1796935955
     },
     {
-      "source": "MarketWatch",
-      "title": "Microsoft’s stock just had its worst day since June. Here’s why.",
-      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
-      "published": "Wed, 09 Dec 2026 22:38:00 GMT",
-      "ts": 1796855880
+      "source": "Cointelegraph",
+      "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
+      "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 19:01:26 +0000",
+      "ts": 1796929286
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "EOS Climbs 11% In a Green Day",
+      "link": "https://www.investing.com/news/cryptocurrency-news/eos-climbs-11-in-a-green-day-5080092",
+      "published": "2026-12-10 18:03:03",
+      "ts": 1796925783
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+      "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Thu, 10 Dec 2026 17:56:41 +0000",
+      "ts": 1796925401
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Short-dated Treasury yields rise as CPI powers January Fed rate hike bets",
+      "link": "https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455",
+      "published": "2026-12-10 13:40:17",
+      "ts": 1796910017
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Canadian dollar weakens as BoC signals pause",
+      "link": "https://www.investing.com/news/forex-news/canadian-dollar-weakens-as-boc-signals-pause-5079062",
+      "published": "2026-12-10 12:12:19",
+      "ts": 1796904739
+    },
+    {
+      "source": "Investing Forex",
+      "title": "RBNZ rate hike to 3% shifts NZD/AUD outlook, Citi says",
+      "link": "https://www.investing.com/news/forex-news/rbnz-rate-hike-to-3-shifts-nzdaud-outlook-citi-says-93CH-5078735",
+      "published": "2026-12-10 10:49:00",
+      "ts": 1796899740
+    },
+    {
+      "source": "Investing Forex",
+      "title": "BofA warns ECB may tighten EUR liquidity with reserve requirement rise",
+      "link": "https://www.investing.com/news/forex-news/bofa-warns-ecb-may-tighten-eur-liquidity-with-reserve-requirement-rise-93CH-5078713",
+      "published": "2026-12-10 10:35:35",
+      "ts": 1796898935
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Plether Launches Dollar Index Perpetual DEX on Arbitrum One",
+      "link": "https://www.investing.com/news/cryptocurrency-news/plether-launches-dollar-index-perpetual-dex-on-arbitrum-one-5078663",
+      "published": "2026-12-10 10:13:07",
+      "ts": 1796897587
     },
     {
       "source": "Investing Crypto",
@@ -107,27 +177,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
       "published": "2026-12-09 22:33:00",
       "ts": 1796855580
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
-      "link": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 22:23:37 +0000",
-      "ts": 1796855017
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Cypherpunk moves to shore up share price with reverse stock split",
-      "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 21:19:34 +0000",
-      "ts": 1796851174
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
-      "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 20:54:53 +0000",
-      "ts": 1796849693
     },
     {
       "source": "Investing Forex",
@@ -144,25 +193,11 @@
       "ts": 1796843617
     },
     {
-      "source": "Cointelegraph",
-      "title": "Fed raises rates by 25 basis points, projects further hikes in 2027",
-      "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Wed, 09 Dec 2026 19:05:45 +0000",
-      "ts": 1796843145
-    },
-    {
       "source": "Investing Forex",
       "title": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
       "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
       "published": "2026-12-08 22:32:05",
       "ts": 1796769125
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Nomura raises Bank of England rate hike forecast to three",
-      "link": "https://www.investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505",
-      "published": "2026-12-08 19:50:45",
-      "ts": 1796759445
     },
     {
       "source": "Investing Crypto",
@@ -179,20 +214,6 @@
       "ts": 1796743755
     },
     {
-      "source": "Investing Forex",
-      "title": "Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
-      "link": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860",
-      "published": "2026-12-08 14:04:08",
-      "ts": 1796738648
-    },
-    {
-      "source": "Investing Forex",
-      "title": "U.S. yields edge higher ahead of auction and Fed decision",
-      "link": "https://www.investing.com/news/forex-news/global-bonds-rally-as-rba-pause-and-tech-jitters-fuel-bids-ahead-of-fed-5072724",
-      "published": "2026-12-08 13:29:32",
-      "ts": 1796736572
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitrue Launches Up to 12% APR Flexible Staking as Bitcoin Volatility Spikes",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-launches-up-to-12-apr-flexible-staking-as-bitcoin-volatility-spikes-5073556",
@@ -200,32 +221,11 @@
       "ts": 1796735184
     },
     {
-      "source": "Investing Forex",
-      "title": "Sterling today: Pound steady as dollar braces for Fed decision",
-      "link": "https://www.investing.com/news/forex-news/sterling-today-pound-steady-as-dollar-braces-for-fed-decision-5073145",
-      "published": "2026-12-08 11:20:10",
-      "ts": 1796728810
-    },
-    {
       "source": "Investing Crypto",
       "title": "Taurus Integrates Crystal Intelligence To Add Real-time Crypto Risk Monitoring",
       "link": "https://www.investing.com/news/cryptocurrency-news/taurus-integrates-crystal-intelligence-to-add-realtime-crypto-risk-monitoring-5072868",
       "published": "2026-12-08 09:04:12",
       "ts": 1796720652
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "EOS Falls 16% In Selloff",
-      "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-16-in-selloff-5072556",
-      "published": "2026-12-08 06:03:02",
-      "ts": 1796709782
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin Security Consortium backs post-quantum upgrade plan",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-security-consortium-backs-postquantum-upgrade-plan-93CH-5072007",
-      "published": "2026-12-07 22:10:39",
-      "ts": 1796681439
     }
   ]
 }
