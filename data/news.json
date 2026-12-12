@@ -1,28 +1,133 @@
 {
-  "updated_utc": "2026-12-11T16:08:57.918046+00:00",
+  "updated_utc": "2026-12-12T08:11:26.693659+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
     {
-      "source": "MarketWatch",
-      "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
-      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 15:47:00 GMT",
-      "ts": 1797004020
+      "source": "Cointelegraph",
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "link": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 06:44:00 +0000",
+      "ts": 1797057840
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin rebounds above $47k as miner distress and capital outflows weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebounds-above-47k-as-miner-distress-and-capital-outflows-weigh-5083282",
+      "published": "2026-12-12 05:45:07",
+      "ts": 1797054307
     },
     {
       "source": "MarketWatch",
-      "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 15:30:00 GMT",
-      "ts": 1797003000
+      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 02:30:00 GMT",
+      "ts": 1797042600
     },
     {
       "source": "MarketWatch",
-      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 15:30:00 GMT",
-      "ts": 1797003000
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 02:01:00 GMT",
+      "ts": 1797040860
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
+      "link": "https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077",
+      "published": "2026-12-12 01:43:04",
+      "ts": 1797039784
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 01:31:00 GMT",
+      "ts": 1797039060
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+      "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 01:02:00 GMT",
+      "ts": 1797037320
+    },
+    {
+      "source": "MarketWatch",
+      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:33:00 GMT",
+      "ts": 1797028380
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
+      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:27:00 GMT",
+      "ts": 1797028020
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
+      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:23:00 GMT",
+      "ts": 1797027780
+    },
+    {
+      "source": "MarketWatch",
+      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
+      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
+      "published": "Fri, 11 Dec 2026 22:08:00 GMT",
+      "ts": 1797026880
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 21:57:21 +0000",
+      "ts": 1797026241
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US lawmaker moves to block CFTC’s prediction market framework",
+      "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 21:52:25 +0000",
+      "ts": 1797025945
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 21:32:38 +0000",
+      "ts": 1797024758
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 19:59:39 +0000",
+      "ts": 1797019179
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 17:43:44 +0000",
+      "ts": 1797011024
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Litecoin Climbs 10% In a Green Day",
+      "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-a-green-day-5082455",
+      "published": "2026-12-11 17:11:06",
+      "ts": 1797009066
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 11 Dec 2026 17:05:44 +0000",
+      "ts": 1797008744
     },
     {
       "source": "Investing Forex",
@@ -32,53 +137,11 @@
       "ts": 1797001074
     },
     {
-      "source": "MarketWatch",
-      "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 14:55:00 GMT",
-      "ts": 1797000900
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
-      "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 14:46:00 GMT",
-      "ts": 1797000360
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
-      "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 14:39:00 GMT",
-      "ts": 1796999940
-    },
-    {
       "source": "Investing Crypto",
       "title": "Bitcoin retreats to $46k, but set for first positive week in 10",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-dips-below-47k-but-set-for-first-positive-week-in-10-5080884",
       "published": "2026-12-11 14:34:15",
       "ts": 1796999655
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 14:30:00 GMT",
-      "ts": 1796999400
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
-      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 14:11:00 GMT",
-      "ts": 1796998260
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 13:38:21 +0000",
-      "ts": 1796996301
     },
     {
       "source": "Investing Forex",
@@ -123,53 +186,11 @@
       "ts": 1796994144
     },
     {
-      "source": "Cointelegraph",
-      "title": "Zcash testnet adds post-quantum addresses, freezes Sapling deposits",
-      "link": "https://cointelegraph.com/news/zcash-post-quantum-addresses-testnet-freezes-sapling-deposits?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 12:41:31 +0000",
-      "ts": 1796992891
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 11:52:08 +0000",
-      "ts": 1796989928
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
-      "link": "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 11:08:00 +0000",
-      "ts": 1796987280
-    },
-    {
       "source": "Investing Forex",
       "title": "Citi sees AUD/USD falling further amid risk-off pressures",
       "link": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493",
       "published": "2026-12-11 10:39:48",
       "ts": 1796985588
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
-      "link": "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 10:02:35 +0000",
-      "ts": 1796983355
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Washington state judge rules Coinbase staking is not a security",
-      "link": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 09:14:53 +0000",
-      "ts": 1796980493
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
-      "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 07:58:36 +0000",
-      "ts": 1796975916
     },
     {
       "source": "Investing Crypto",
@@ -205,27 +226,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/plether-launches-dollar-index-perpetual-dex-on-arbitrum-one-5078663",
       "published": "2026-12-10 10:13:07",
       "ts": 1796897587
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
-      "published": "2026-12-09 22:33:00",
-      "ts": 1796855580
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "SEC proposes rules for broker-dealers to custody crypto assets",
-      "link": "https://www.investing.com/news/cryptocurrency-news/sec-proposes-rules-for-brokerdealers-to-custody-crypto-assets-432SI-5074165",
-      "published": "2026-12-08 15:31:01",
-      "ts": 1796743861
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin muted at $46k with encryption upgrades, Fed in focus",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-rebound-stalls-at-47k-with-encryption-upgrades-fed-in-focus-5072394",
-      "published": "2026-12-08 15:29:15",
-      "ts": 1796743755
     }
   ]
 }
