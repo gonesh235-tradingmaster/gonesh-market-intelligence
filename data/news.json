@@ -1,8 +1,92 @@
 {
-  "updated_utc": "2026-12-12T08:11:26.693659+00:00",
+  "updated_utc": "2026-12-13T00:06:58.738324+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 23:00:00 GMT",
+      "ts": 1797116400
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 22:45:00 GMT",
+      "ts": 1797115500
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 22:30:00 GMT",
+      "ts": 1797114600
+    },
+    {
+      "source": "MarketWatch",
+      "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 19:50:00 GMT",
+      "ts": 1797105000
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 19:16:00 GMT",
+      "ts": 1797102960
+    },
+    {
+      "source": "MarketWatch",
+      "title": "These investors didn’t blink when their retirement accounts fell 30%",
+      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 18:41:00 GMT",
+      "ts": 1797100860
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 18:28:00 GMT",
+      "ts": 1797100080
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Bitcoin in the AI age: How real is the attack vector?",
+      "link": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
+      "published": "2026-12-12 18:21:53",
+      "ts": 1797099713
+    },
+    {
+      "source": "MarketWatch",
+      "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+      "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+      "published": "Sat, 12 Dec 2026 17:57:00 GMT",
+      "ts": 1797098220
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 13:19:00 +0000",
+      "ts": 1797081540
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "link": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 12:02:00 +0000",
+      "ts": 1797076920
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "link": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 12 Dec 2026 09:13:00 +0000",
+      "ts": 1797066780
+    },
     {
       "source": "Cointelegraph",
       "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
@@ -18,74 +102,11 @@
       "ts": 1797054307
     },
     {
-      "source": "MarketWatch",
-      "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 02:30:00 GMT",
-      "ts": 1797042600
-    },
-    {
-      "source": "MarketWatch",
-      "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 02:01:00 GMT",
-      "ts": 1797040860
-    },
-    {
       "source": "Investing Crypto",
       "title": "Breaking Bitcoin requires computing power that doesn’t exist yet",
       "link": "https://www.investing.com/news/cryptocurrency-news/breaking-bitcoin-requires-computing-power-that-doesnt-exist-yet-5083077",
       "published": "2026-12-12 01:43:04",
       "ts": 1797039784
-    },
-    {
-      "source": "MarketWatch",
-      "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 01:31:00 GMT",
-      "ts": 1797039060
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
-      "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "published": "Sat, 12 Dec 2026 01:02:00 GMT",
-      "ts": 1797037320
-    },
-    {
-      "source": "MarketWatch",
-      "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
-      "link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:33:00 GMT",
-      "ts": 1797028380
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:27:00 GMT",
-      "ts": 1797028020
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:23:00 GMT",
-      "ts": 1797027780
-    },
-    {
-      "source": "MarketWatch",
-      "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "published": "Fri, 11 Dec 2026 22:08:00 GMT",
-      "ts": 1797026880
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 21:57:21 +0000",
-      "ts": 1797026241
     },
     {
       "source": "Cointelegraph",
@@ -121,13 +142,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-a-green-day-5082455",
       "published": "2026-12-11 17:11:06",
       "ts": 1797009066
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
-      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 17:05:44 +0000",
-      "ts": 1797008744
     },
     {
       "source": "Investing Forex",
@@ -172,13 +186,6 @@
       "ts": 1796995209
     },
     {
-      "source": "Cointelegraph",
-      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
-      "link": "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 13:15:00 +0000",
-      "ts": 1796994900
-    },
-    {
       "source": "Investing Forex",
       "title": "Bonds rally worldwide as AI funding scare sends investors running for safety",
       "link": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
@@ -198,13 +205,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-11-in-rout-5081160",
       "published": "2026-12-11 07:03:05",
       "ts": 1796972585
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Dollar reclaims footing near 21-month high after hawkish Fed hike",
-      "link": "https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107",
-      "published": "2026-12-10 23:08:34",
-      "ts": 1796944114
     },
     {
       "source": "Investing Crypto",

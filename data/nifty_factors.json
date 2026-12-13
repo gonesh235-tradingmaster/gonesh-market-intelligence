@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12T08:11:26.183928+00:00",
+  "updated_utc": "2026-12-13T00:06:57.621559+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
     "sp500": {
@@ -23,9 +23,9 @@
       "market_state": ""
     },
     "dow": {
-      "value": 48993.9,
+      "value": 48993.88,
       "previous_close": 50760.79,
-      "change": -1766.89,
+      "change": -1766.91,
       "change_percent": -3.48,
       "day_high": 49501.76,
       "day_low": 48968.95,
