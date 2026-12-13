@@ -1,8 +1,50 @@
 {
-  "updated_utc": "2026-12-13T00:06:58.738324+00:00",
+  "updated_utc": "2026-12-13T13:15:57.761388+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+      "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 12:15:00 +0000",
+      "ts": 1797164100
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Goldman explains how to position in FX for more frequent growth shocks",
+      "link": "https://www.investing.com/news/forex-news/goldman-explains-how-to-position-in-fx-for-more-frequent-growth-shocks-5083915",
+      "published": "2026-12-13 11:00:00",
+      "ts": 1797159600
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Citi’s post-FOMC FX playbook: 2 currencies to sell against the dollar",
+      "link": "https://www.investing.com/news/forex-news/citis-postfomc-fx-playbook-2-currencies-to-sell-against-the-dollar-5083909",
+      "published": "2026-12-13 10:23:51",
+      "ts": 1797157431
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 10:11:00 +0000",
+      "ts": 1797156660
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sun, 13 Dec 2026 07:07:00 +0000",
+      "ts": 1797145620
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-trades-above-48k-as-30bn-wallet-migration-reshapes-crypto-holdings-5083830",
+      "published": "2026-12-13 05:59:43",
+      "ts": 1797141583
+    },
     {
       "source": "MarketWatch",
       "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -116,27 +158,6 @@
       "ts": 1797025945
     },
     {
-      "source": "Cointelegraph",
-      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 21:32:38 +0000",
-      "ts": 1797024758
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ledger finds 7 more apps affected by private key vulnerability",
-      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 19:59:39 +0000",
-      "ts": 1797019179
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "link": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 11 Dec 2026 17:43:44 +0000",
-      "ts": 1797011024
-    },
-    {
       "source": "Investing Crypto",
       "title": "Litecoin Climbs 10% In a Green Day",
       "link": "https://www.investing.com/news/cryptocurrency-news/litecoin-climbs-10-in-a-green-day-5082455",
@@ -186,20 +207,6 @@
       "ts": 1796995209
     },
     {
-      "source": "Investing Forex",
-      "title": "Bonds rally worldwide as AI funding scare sends investors running for safety",
-      "link": "https://www.investing.com/news/forex-news/global-bonds-surge-as-ai-financing-rout-sends-investors-fleeing-tech-5081097",
-      "published": "2026-12-11 13:02:24",
-      "ts": 1796994144
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Citi sees AUD/USD falling further amid risk-off pressures",
-      "link": "https://www.investing.com/news/forex-news/citi-sees-audusd-falling-further-amid-riskoff-pressures-93CH-5081493",
-      "published": "2026-12-11 10:39:48",
-      "ts": 1796985588
-    },
-    {
       "source": "Investing Crypto",
       "title": "EOS Falls 11% In Rout",
       "link": "https://www.investing.com/news/cryptocurrency-news/eos-falls-11-in-rout-5081160",
@@ -219,13 +226,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/eos-climbs-11-in-a-green-day-5080092",
       "published": "2026-12-10 18:03:03",
       "ts": 1796925783
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Plether Launches Dollar Index Perpetual DEX on Arbitrum One",
-      "link": "https://www.investing.com/news/cryptocurrency-news/plether-launches-dollar-index-perpetual-dex-on-arbitrum-one-5078663",
-      "published": "2026-12-10 10:13:07",
-      "ts": 1796897587
     }
   ]
 }
