@@ -1,16 +1,16 @@
 {
-  "updated_utc": "2026-12-18T00:56:13.559803+00:00",
+  "updated_utc": "2026-12-18T06:15:01.132680+00:00",
   "source": "CoinGecko",
   "source_url": "https://www.coingecko.com/en/coins/bitcoin",
   "data": {
-    "price": 45144,
-    "previous_close": 44367.84,
-    "change_24h": 776.16,
-    "change_24h_percent": 1.75,
+    "price": 44819,
+    "previous_close": 45043.55,
+    "change_24h": -224.55,
+    "change_24h_percent": -0.5,
     "high_24h": 46436,
-    "low_24h": 44303,
-    "volume_24h": 30067350876,
-    "mood_score": 0,
-    "mood_reason": "BTC up 1.75% in 24h • Funding elevated (0.481%) — longs overheated"
+    "low_24h": 44315,
+    "volume_24h": 29727239263,
+    "mood_score": -4,
+    "mood_reason": "Funding elevated (0.204%) — longs overheated"
   }
 }
