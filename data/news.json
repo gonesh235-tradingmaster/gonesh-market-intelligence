@@ -1,8 +1,15 @@
 {
-  "updated_utc": "2026-12-19T00:53:34.610984+00:00",
+  "updated_utc": "2026-12-19T05:50:49.507404+00:00",
   "source": "RSS feeds",
-  "count": 32,
+  "count": 31,
   "items": [
+    {
+      "source": "Investing Crypto",
+      "title": "Ethereum Climbs 10% In Bullish Trade",
+      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5096075",
+      "published": "2026-12-19 02:05:04",
+      "ts": 1797645904
+    },
     {
       "source": "MarketWatch",
       "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
@@ -184,20 +191,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-as-investors-gain-confidence-5093007",
       "published": "2026-12-17 15:01:57",
       "ts": 1797519717
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Ethereum Climbs 10% In Bullish Trade",
-      "link": "https://www.investing.com/news/cryptocurrency-news/ethereum-climbs-10-in-bullish-trade-5092995",
-      "published": "2026-12-17 14:56:02",
-      "ts": 1797519362
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "BTCC Exchange Wins \"Best Futures Trading Platform\" at The Cryptonomist Awards 2026",
-      "link": "https://www.investing.com/news/cryptocurrency-news/btcc-exchange-wins-best-futures-trading-platform-at-the-cryptonomist-awards-2026-5092989",
-      "published": "2026-12-17 14:53:34",
-      "ts": 1797519214
     },
     {
       "source": "Investing Forex",
