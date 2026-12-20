@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T20:39:44.397027+00:00",
+  "updated_utc": "2026-12-20T23:50:37.713265+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
     "sp500": {
@@ -57,43 +57,43 @@
   },
   "commodities": {
     "brent": {
-      "value": 87.8,
+      "value": 88.24,
       "previous_close": 83.17,
-      "change": 4.63,
-      "change_percent": 5.57,
-      "day_high": 88.57,
-      "day_low": 86.64,
+      "change": 5.07,
+      "change_percent": 6.1,
+      "day_high": 88.5,
+      "day_low": 88.08,
       "currency": "USD",
       "market_state": ""
     },
     "wti": {
-      "value": 80.69,
+      "value": 81.1,
       "previous_close": 76.08,
-      "change": 4.61,
-      "change_percent": 6.06,
-      "day_high": 81.53,
-      "day_low": 79.85,
+      "change": 5.02,
+      "change_percent": 6.6,
+      "day_high": 81.26,
+      "day_low": 80.91,
       "currency": "USD",
       "market_state": ""
     },
     "gold": {
-      "value": 3677.9,
+      "value": 3684.8,
       "previous_close": 3738.1,
-      "change": -60.2,
-      "change_percent": -1.61,
-      "day_high": 3731.8,
-      "day_low": 3644.2,
+      "change": -53.3,
+      "change_percent": -1.43,
+      "day_high": 3687.9,
+      "day_low": 3674.2,
       "currency": "USD",
       "market_state": ""
     }
   },
   "dxy": {
-    "value": 106.44,
+    "value": 106.36,
     "previous_close": 105.72,
-    "change": 0.72,
-    "change_percent": 0.68,
-    "day_high": 106.47,
-    "day_low": 105.81,
+    "change": 0.64,
+    "change_percent": 0.61,
+    "day_high": 106.42,
+    "day_low": 106.36,
     "currency": "USD",
     "market_state": ""
   }
