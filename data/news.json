@@ -1,8 +1,15 @@
 {
-  "updated_utc": "2026-12-20T01:13:07.752239+00:00",
+  "updated_utc": "2026-12-20T06:22:45.051923+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-above-46k-as-etf-outflows-and-bearish-2027-forecasts-weigh-5096846",
+      "published": "2026-12-20 05:48:01",
+      "ts": 1797745681
+    },
     {
       "source": "MarketWatch",
       "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -191,13 +198,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/arbitron-opens-crossvenue-arbitrage-desk-to-retail-accounts-5093157",
       "published": "2026-12-17 16:57:05",
       "ts": 1797526625
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Cardano Climbs 10% As Investors Gain Confidence",
-      "link": "https://www.investing.com/news/cryptocurrency-news/cardano-climbs-10-as-investors-gain-confidence-5093007",
-      "published": "2026-12-17 15:01:57",
-      "ts": 1797519717
     },
     {
       "source": "Investing Forex",
