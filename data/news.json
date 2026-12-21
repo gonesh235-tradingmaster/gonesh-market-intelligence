@@ -1,8 +1,15 @@
 {
-  "updated_utc": "2026-12-20T23:50:40.086581+00:00",
+  "updated_utc": "2026-12-21T02:44:56.114096+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "Cointelegraph",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Mon, 21 Dec 2026 01:32:03 +0000",
+      "ts": 1797816723
+    },
     {
       "source": "Cointelegraph",
       "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -149,13 +156,6 @@
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-holds-gains-after-boj-hike-as-dollar-eyes-eighth-weekly-advance-5094170",
       "published": "2026-12-18 21:56:48",
       "ts": 1797631008
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Fri, 18 Dec 2026 21:31:21 +0000",
-      "ts": 1797629481
     },
     {
       "source": "Investing Forex",
