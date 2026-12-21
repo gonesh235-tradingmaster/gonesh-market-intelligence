@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21T02:44:55.229420+00:00",
+  "updated_utc": "2026-12-21T09:44:49.809649+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
     "sp500": {
@@ -33,12 +33,12 @@
       "market_state": ""
     },
     "vix": {
-      "value": 17.39,
-      "previous_close": 24.61,
-      "change": -7.22,
-      "change_percent": -29.34,
-      "day_high": 21.19,
-      "day_low": 17.15,
+      "value": 17.78,
+      "previous_close": 25.4,
+      "change": -7.62,
+      "change_percent": -30.0,
+      "day_high": 17.82,
+      "day_low": 17.66,
       "currency": "USD",
       "market_state": ""
     }
@@ -57,42 +57,42 @@
   },
   "commodities": {
     "brent": {
-      "value": 88.34,
-      "previous_close": 83.17,
-      "change": 5.17,
-      "change_percent": 6.22,
+      "value": 87.56,
+      "previous_close": 86.18,
+      "change": 1.38,
+      "change_percent": 1.6,
       "day_high": 88.5,
-      "day_low": 87.86,
+      "day_low": 87.22,
       "currency": "USD",
       "market_state": ""
     },
     "wti": {
-      "value": 81.33,
-      "previous_close": 76.08,
-      "change": 5.25,
-      "change_percent": 6.9,
+      "value": 80.62,
+      "previous_close": 78.34,
+      "change": 2.28,
+      "change_percent": 2.91,
       "day_high": 81.47,
-      "day_low": 80.79,
+      "day_low": 80.19,
       "currency": "USD",
       "market_state": ""
     },
     "gold": {
-      "value": 3669.0,
-      "previous_close": 3738.1,
-      "change": -69.1,
-      "change_percent": -1.85,
-      "day_high": 3707.4,
-      "day_low": 3668.8,
+      "value": 3663.9,
+      "previous_close": 3638.8,
+      "change": 25.1,
+      "change_percent": 0.69,
+      "day_high": 3708.0,
+      "day_low": 3657.5,
       "currency": "USD",
       "market_state": ""
     }
   },
   "dxy": {
-    "value": 106.29,
-    "previous_close": 105.72,
-    "change": 0.57,
-    "change_percent": 0.54,
-    "day_high": 106.42,
+    "value": 106.28,
+    "previous_close": 106.62,
+    "change": -0.34,
+    "change_percent": -0.32,
+    "day_high": 106.43,
     "day_low": 106.23,
     "currency": "USD",
     "market_state": ""
