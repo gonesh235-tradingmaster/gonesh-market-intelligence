@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-23T01:15:33.351159+00:00",
+  "updated_utc": "2026-12-23T07:19:30.324690+00:00",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENSEI",
   "data": {
-    "value": 25465.2,
-    "previous_close": 25666.7,
-    "change": -201.5,
-    "change_percent": -0.79,
-    "day_high": 25609.55,
-    "day_low": 25247.85,
+    "value": 25442.1,
+    "previous_close": 25660.25,
+    "change": -218.15,
+    "change_percent": -0.85,
+    "day_high": 25471.95,
+    "day_low": 25312.4,
     "currency": "INR",
     "market_state": "",
-    "mood_score": 1,
-    "mood_reason": "NIFTY down 0.79% • US markets up 6.63% • US 10Y yield rising sharply"
+    "mood_score": 10,
+    "mood_reason": "NIFTY down 0.85% • US markets up 6.63% • US 10Y yield rising sharply"
   }
 }
