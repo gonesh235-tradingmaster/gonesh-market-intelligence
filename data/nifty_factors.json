@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T05:55:10.050124+00:00",
+  "updated_utc": "2026-12-25T12:58:26.861550+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
     "sp500": {
@@ -34,11 +34,11 @@
     },
     "vix": {
       "value": 14.82,
-      "previous_close": 17.39,
-      "change": -2.57,
-      "change_percent": -14.78,
-      "day_high": null,
-      "day_low": null,
+      "previous_close": 17.0,
+      "change": -2.18,
+      "change_percent": -12.82,
+      "day_high": 14.82,
+      "day_low": 14.82,
       "currency": "USD",
       "market_state": ""
     }
@@ -49,8 +49,8 @@
       "previous_close": 4.98,
       "change": 0.05,
       "change_percent": 0.98,
-      "day_high": 5.04,
-      "day_low": 5.02,
+      "day_high": null,
+      "day_low": null,
       "currency": "USD",
       "market_state": ""
     }
