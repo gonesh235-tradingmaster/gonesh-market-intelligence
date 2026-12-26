@@ -1,8 +1,15 @@
 {
-  "updated_utc": "2026-12-26T20:12:36.589845+00:00",
+  "updated_utc": "2026-12-26T23:40:36.103080+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "Investing Crypto",
+      "title": "Coinbase hit by Christmas Day hack via deposit bug",
+      "link": "https://www.investing.com/news/cryptocurrency-news/coinbase-hit-by-christmas-day-hack-via-deposit-bug-5104168",
+      "published": "2026-12-26 22:21:26",
+      "ts": 1798323686
+    },
     {
       "source": "MarketWatch",
       "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
@@ -219,13 +226,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-2027-outlook-5-forces-that-could-shape-the-year-93CH-5102555",
       "published": "2026-12-23 15:13:54",
       "ts": 1798038834
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Schwab favors Bitcoin, Ethereum over XRP Ledger, Avalanche heading into 2027",
-      "link": "https://www.investing.com/news/cryptocurrency-news/schwab-favors-bitcoin-ethereum-over-xrp-ledger-avalanche-heading-into-2027-5102530",
-      "published": "2026-12-23 14:43:17",
-      "ts": 1798036997
     }
   ]
 }
