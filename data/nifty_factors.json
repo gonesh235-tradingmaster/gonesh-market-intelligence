@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27T02:51:48.672919+00:00",
+  "updated_utc": "2026-12-27T09:32:27.466845+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
     "sp500": {
@@ -77,10 +77,10 @@
       "market_state": ""
     },
     "gold": {
-      "value": 3646.7,
+      "value": 3651.5,
       "previous_close": 3635.9,
-      "change": 10.8,
-      "change_percent": 0.3,
+      "change": 15.6,
+      "change_percent": 0.43,
       "day_high": 3677.6,
       "day_low": 3621.4,
       "currency": "USD",
