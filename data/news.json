@@ -1,8 +1,71 @@
 {
-  "updated_utc": "2026-12-30T02:55:41.999408+00:00",
+  "updated_utc": "2026-12-30T10:16:10.105928+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "Investing Forex",
+      "title": "Euro yields hover near 1-month highs, capping inflation-scarred 2026",
+      "link": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181",
+      "published": "2026-12-30 10:12:07",
+      "ts": 1798625527
+    },
+    {
+      "source": "MarketWatch",
+      "title": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+      "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+      "published": "Wed, 30 Dec 2026 10:03:00 GMT",
+      "ts": 1798624980
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 10:01:06 +0000",
+      "ts": 1798624866
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin recovers toward $49,000 as Treasury yields, ETF outflows weigh",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
+      "published": "2026-12-30 09:23:47",
+      "ts": 1798622627
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 08:09:35 +0000",
+      "ts": 1798618175
+    },
+    {
+      "source": "Investing Forex",
+      "title": "Asian FX: Yen nears intervention levels as dollar heads for decade-best year",
+      "link": "https://www.investing.com/news/forex-news/asian-fx-yen-nears-intervention-levels-as-dollar-heads-for-decadebest-year-5107083",
+      "published": "2026-12-30 08:00:51",
+      "ts": 1798617651
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 07:44:17 +0000",
+      "ts": 1798616657
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 06:00:00 +0000",
+      "ts": 1798610400
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Wed, 30 Dec 2026 03:58:16 +0000",
+      "ts": 1798603096
+    },
     {
       "source": "Investing Crypto",
       "title": "Changer+ Stablecoin Wallet Launches Industry-First Wallet Score for All Users After 1.5M+ Global Installations",
@@ -68,13 +131,6 @@
     },
     {
       "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 22:19:46 +0000",
-      "ts": 1798582786
-    },
-    {
-      "source": "Cointelegraph",
       "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
       "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Tue, 29 Dec 2026 22:12:43 +0000",
@@ -86,34 +142,6 @@
       "link": "https://www.investing.com/news/forex-news/asia-fx-yen-nears-intervention-threshold-as-cuba-strikes-bolster-dollar-demand-5105733",
       "published": "2026-12-29 22:11:11",
       "ts": 1798582271
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-      "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 22:09:54 +0000",
-      "ts": 1798582194
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-      "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 21:59:45 +0000",
-      "ts": 1798581585
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-      "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 21:25:13 +0000",
-      "ts": 1798579513
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Ethereum to pause attester slashing amid AI security concerns",
-      "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Tue, 29 Dec 2026 20:35:54 +0000",
-      "ts": 1798576554
     },
     {
       "source": "Investing Forex",
@@ -135,13 +163,6 @@
       "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
       "published": "Tue, 29 Dec 2026 18:43:00 GMT",
       "ts": 1798569780
-    },
-    {
-      "source": "MarketWatch",
-      "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
-      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "published": "Tue, 29 Dec 2026 18:05:00 GMT",
-      "ts": 1798567500
     },
     {
       "source": "Investing Forex",
@@ -205,27 +226,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-holds-near-49000-as-rate-outlook-liquidity-concerns-weigh-5104179",
       "published": "2026-12-27 10:39:20",
       "ts": 1798367960
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin slips as rebound stalls, heads for 17% drop in December",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-nears-50k-as-crypto-extends-christmas-rebound-5104071",
-      "published": "2026-12-26 08:31:00",
-      "ts": 1798273860
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
-      "link": "https://www.investing.com/news/forex-news/citis-2027-usdjpy-forecast-key-rate-drivers-and-currency-targets-5104134",
-      "published": "2026-12-26 07:33:52",
-      "ts": 1798270432
-    },
-    {
-      "source": "Investing Forex",
-      "title": "Chinese yuan weakens as U.S. chip restrictions spur trade war fears",
-      "link": "https://www.investing.com/news/forex-news/chinese-yuan-weakens-as-us-chip-restrictions-spur-trade-war-fears-5104072",
-      "published": "2026-12-25 08:07:09",
-      "ts": 1798186029
     }
   ]
 }
