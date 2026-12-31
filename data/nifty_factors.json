@@ -1,98 +1,26 @@
 {
-  "updated_utc": "2026-12-31T18:56:51.021308+00:00",
+  "updated_utc": "2026-12-31T23:59:41.723358+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
-    "sp500": {
-      "value": 7236.12,
-      "previous_close": 7378.44,
-      "change": -142.32,
-      "change_percent": -1.93,
-      "day_high": 7322.6,
-      "day_low": 7217.92,
-      "currency": "USD",
-      "market_state": ""
-    },
-    "nasdaq": {
-      "value": 24355.18,
-      "previous_close": 25028.96,
-      "change": -673.78,
-      "change_percent": -2.69,
-      "day_high": 24704.32,
-      "day_low": 24283.2,
-      "currency": "USD",
-      "market_state": ""
-    },
-    "dow": {
-      "value": 49363.65,
-      "previous_close": 50106.46,
-      "change": -742.81,
-      "change_percent": -1.48,
-      "day_high": 49843.87,
-      "day_low": 49236.86,
-      "currency": "USD",
-      "market_state": ""
-    },
-    "vix": {
-      "value": 18.55,
-      "previous_close": 15.43,
-      "change": 3.12,
-      "change_percent": 20.22,
-      "day_high": 19.47,
-      "day_low": 17.36,
-      "currency": "USD",
-      "market_state": ""
-    }
+    "sp500": null,
+    "nasdaq": null,
+    "dow": null,
+    "vix": null
   },
   "bonds": {
-    "us10y": {
-      "value": 5.2,
-      "previous_close": 5.03,
-      "change": 0.18,
-      "change_percent": 3.5,
-      "day_high": 5.21,
-      "day_low": 5.13,
-      "currency": "USD",
-      "market_state": ""
-    }
+    "us10y": null
   },
   "commodities": {
-    "brent": {
-      "value": 89.49,
-      "previous_close": 90.15,
-      "change": -0.66,
-      "change_percent": -0.73,
-      "day_high": null,
-      "day_low": null,
-      "currency": "USD",
-      "market_state": ""
-    },
-    "wti": {
-      "value": 80.56,
-      "previous_close": 79.89,
-      "change": 0.67,
-      "change_percent": 0.84,
-      "day_high": null,
-      "day_low": null,
-      "currency": "USD",
-      "market_state": ""
-    },
-    "gold": {
-      "value": 3590.8,
-      "previous_close": 3603.1,
-      "change": -12.3,
-      "change_percent": -0.34,
-      "day_high": null,
-      "day_low": null,
-      "currency": "USD",
-      "market_state": ""
-    }
+    "brent": null,
+    "wti": null,
+    "gold": null
   },
   "dxy": {
-    "value": 107.43,
+    "value": 107.45,
     "previous_close": 106.4,
-    "change": 1.03,
-    "change_percent": 0.97,
-    "day_high": 107.47,
+    "change": 1.05,
+    "change_percent": 0.98,
+    "day_high": 107.51,
     "day_low": 106.71,
     "currency": "USD",
     "market_state": ""
