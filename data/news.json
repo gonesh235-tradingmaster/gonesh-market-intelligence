@@ -1,28 +1,91 @@
 {
-  "updated_utc": "2027-01-01T06:25:24.233224+00:00",
+  "updated_utc": "2027-01-01T15:13:43.724477+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
     {
       "source": "MarketWatch",
-      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:45:00 GMT",
-      "ts": 1798760700
+      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 14:51:00 GMT",
+      "ts": 1798815060
     },
     {
       "source": "MarketWatch",
-      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:31:00 GMT",
-      "ts": 1798759860
+      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 14:48:00 GMT",
+      "ts": 1798814880
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 01 Jan 2027 13:33:03 +0000",
+      "ts": 1798810383
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Here’s what happened in crypto today",
+      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 01 Jan 2027 13:31:03 +0000",
+      "ts": 1798810263
+    },
+    {
+      "source": "MarketWatch",
+      "title": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
+      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 13:15:00 GMT",
+      "ts": 1798809300
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 01 Jan 2027 12:20:41 +0000",
+      "ts": 1798806041
     },
     {
       "source": "MarketWatch",
       "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
       "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:15:00 GMT",
-      "ts": 1798758900
+      "published": "Fri, 01 Jan 2027 12:16:00 GMT",
+      "ts": 1798805760
+    },
+    {
+      "source": "MarketWatch",
+      "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 12:15:00 GMT",
+      "ts": 1798805700
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Travala Launches 2027 Real World Travel Sale with up to 60% off Hotels & Creator Challenge",
+      "link": "https://www.investing.com/news/cryptocurrency-news/travala-launches-2027-real-world-travel-sale-with-up-to-60-off-hotels--creator-challenge-5109679",
+      "published": "2027-01-01 12:13:25",
+      "ts": 1798805605
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Fri, 01 Jan 2027 11:43:13 +0000",
+      "ts": 1798803793
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "Fri, 01 Jan 2027 11:30:00 GMT",
+      "ts": 1798803000
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "published": "2027-01-01 08:52:26",
+      "ts": 1798793546
     },
     {
       "source": "Investing Crypto",
@@ -30,13 +93,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-tops-51000-as-quantumsecurity-compromise-fuels-yearend-rally-5108469",
       "published": "2026-12-31 23:09:38",
       "ts": 1798758578
-    },
-    {
-      "source": "MarketWatch",
-      "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 23:07:00 GMT",
-      "ts": 1798758420
     },
     {
       "source": "Investing Forex",
@@ -67,25 +123,11 @@
       "ts": 1798749300
     },
     {
-      "source": "MarketWatch",
-      "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 19:21:00 GMT",
-      "ts": 1798744860
-    },
-    {
       "source": "Investing Forex",
       "title": "Trump hits refined copper imports with 15% tariff",
       "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
       "published": "2026-12-31 18:54:20",
       "ts": 1798743260
-    },
-    {
-      "source": "MarketWatch",
-      "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-      "published": "Thu, 31 Dec 2026 18:43:00 GMT",
-      "ts": 1798742580
     },
     {
       "source": "Cointelegraph",
@@ -109,13 +151,6 @@
       "ts": 1798736369
     },
     {
-      "source": "Cointelegraph",
-      "title": "Here’s what happened in crypto today",
-      "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 31 Dec 2026 14:10:18 +0000",
-      "ts": 1798726218
-    },
-    {
       "source": "Investing Forex",
       "title": "U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
       "link": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
@@ -130,25 +165,11 @@
       "ts": 1798720829
     },
     {
-      "source": "Cointelegraph",
-      "title": "Latvia draws Polish firms seeking crypto licenses amid MiCA deadlock",
-      "link": "https://cointelegraph.com/news/latvia-crypto-license-hub-poland-mica-deadlock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 31 Dec 2026 12:30:00 +0000",
-      "ts": 1798720200
-    },
-    {
       "source": "Investing Forex",
       "title": "Breaking down the dollar’s future as the world’s leading currency",
       "link": "https://www.investing.com/news/forex-news/breaking-down-the-dollars-future-as-the-worlds-leading-currency-5108670",
       "published": "2026-12-31 11:56:17",
       "ts": 1798718177
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-      "link": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 31 Dec 2026 10:25:50 +0000",
-      "ts": 1798712750
     },
     {
       "source": "Investing Forex",
@@ -163,13 +184,6 @@
       "link": "https://www.investing.com/news/forex-news/sterling-today-pound-heads-for-worst-year-since-2022-as-dollar-dominates-5108543",
       "published": "2026-12-31 09:52:09",
       "ts": 1798710729
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 31 Dec 2026 08:38:29 +0000",
-      "ts": 1798706309
     },
     {
       "source": "Investing Crypto",
@@ -212,20 +226,6 @@
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-climbs-above-49000-as-asia-stocks-rebound-but-spot-demand-lags-5105745",
       "published": "2026-12-29 22:23:03",
       "ts": 1798582983
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitrue AI Adds a Real-Time News Terminal to the Chart",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitrue-ai-adds-a-realtime-news-terminal-to-the-chart-5106031",
-      "published": "2026-12-29 13:22:47",
-      "ts": 1798550567
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin dips to $48.4k as China chip curbs weigh on risk appetite",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-below-48500-as-china-chip-curbs-weigh-on-risk-appetite-5104254",
-      "published": "2026-12-28 22:27:51",
-      "ts": 1798496871
     }
   ]
 }

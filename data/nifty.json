@@ -1,13 +1,13 @@
 {
-  "updated_utc": "2027-01-01T06:25:23.405361+00:00",
+  "updated_utc": "2027-01-01T15:13:39.634824+00:00",
   "source": "Yahoo Finance",
   "source_url": "https://finance.yahoo.com/quote/%5ENSEI",
   "data": {
-    "value": 25286.1,
+    "value": 25275.5,
     "previous_close": 25390.65,
-    "change": -104.55,
-    "change_percent": -0.41,
-    "day_high": 25316.4,
+    "change": -115.15,
+    "change_percent": -0.45,
+    "day_high": 25339.95,
     "day_low": 25138.8,
     "currency": "INR",
     "market_state": "",

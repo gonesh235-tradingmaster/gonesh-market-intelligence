@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01T06:25:23.405635+00:00",
+  "updated_utc": "2027-01-01T15:13:39.635085+00:00",
   "source": "Yahoo Finance",
   "us_markets": {
     "sp500": {
@@ -37,8 +37,8 @@
       "previous_close": 15.43,
       "change": 2.26,
       "change_percent": 14.65,
-      "day_high": null,
-      "day_low": null,
+      "day_high": 17.69,
+      "day_low": 17.69,
       "currency": "USD",
       "market_state": ""
     }
@@ -49,8 +49,8 @@
       "previous_close": 5.03,
       "change": 0.17,
       "change_percent": 3.42,
-      "day_high": 5.21,
-      "day_low": 5.13,
+      "day_high": null,
+      "day_low": null,
       "currency": "USD",
       "market_state": ""
     }

@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2027-01-01T06:25:24.280935+00:00",
+  "updated_utc": "2027-01-01T15:13:43.763711+00:00",
   "source": "Computed from NIFTY + BTC",
   "score": -20,
   "label": "NEUTRAL",
-  "explanation": "Global mood is neutral (score -20). NIFTY: US markets down 1.83% • US 10Y yield rising sharply • Dollar strengthening | BTC: BTC down 3.86% in 24h • Funding elevated (0.092%) — longs overheated",
+  "explanation": "Global mood is neutral (score -20). NIFTY: US markets down 1.83% • US 10Y yield rising sharply • Dollar strengthening | BTC: BTC down 3.00% in 24h • Funding elevated (0.250%) — longs overheated",
   "components": [
     {
       "asset": "NIFTY",
@@ -12,7 +12,7 @@
     },
     {
       "asset": "BTC",
-      "score": -9,
+      "score": -8,
       "weight": 0.5
     }
   ]
