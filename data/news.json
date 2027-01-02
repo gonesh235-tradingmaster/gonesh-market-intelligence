@@ -1,21 +1,35 @@
 {
-  "updated_utc": "2027-01-02T02:13:54.281557+00:00",
+  "updated_utc": "2027-01-02T09:12:46.656341+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
     {
-      "source": "MarketWatch",
-      "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-      "published": "Sat, 02 Jan 2027 01:16:00 GMT",
-      "ts": 1798852560
+      "source": "Cointelegraph",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 02 Jan 2027 08:51:00 +0000",
+      "ts": 1798879860
+    },
+    {
+      "source": "Cointelegraph",
+      "title": "China proposes AI law requiring companies to keep systems under control",
+      "link": "https://cointelegraph.com/news/china-proposes-ai-law-requiring-companies-to-keep-systems-under-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published": "Sat, 02 Jan 2027 07:31:00 +0000",
+      "ts": 1798875060
     },
     {
       "source": "Investing Crypto",
-      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "title": "Bitcoin drops below $47,000 as Iran war escalation, Fed rate hike fears rattle",
       "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "published": "2027-01-01 22:47:16",
-      "ts": 1798843636
+      "published": "2027-01-02 05:52:37",
+      "ts": 1798869157
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "published": "Sat, 02 Jan 2027 02:26:00 GMT",
+      "ts": 1798856760
     },
     {
       "source": "MarketWatch",
@@ -142,20 +156,6 @@
       "link": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
       "published": "2026-12-31 18:54:20",
       "ts": 1798743260
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-      "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 31 Dec 2026 18:00:00 +0000",
-      "ts": 1798740000
-    },
-    {
-      "source": "Cointelegraph",
-      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-      "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published": "Thu, 31 Dec 2026 17:32:01 +0000",
-      "ts": 1798738321
     },
     {
       "source": "Investing Forex",

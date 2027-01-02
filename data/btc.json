@@ -1,5 +1,16 @@
 {
-  "status": "DATA UNAVAILABLE",
-  "reason": "CoinGecko did not return BTC data",
-  "updated_utc": "2027-01-02T02:13:53.640170+00:00"
+  "updated_utc": "2027-01-02T09:12:45.466415+00:00",
+  "source": "CoinGecko",
+  "source_url": "https://www.coingecko.com/en/coins/bitcoin",
+  "data": {
+    "price": 46965,
+    "previous_close": 49475.27,
+    "change_24h": -2510.27,
+    "change_24h_percent": -5.07,
+    "high_24h": 49599,
+    "low_24h": 46495,
+    "volume_24h": 21876882670,
+    "mood_score": -11,
+    "mood_reason": "BTC down 5.07% in 24h • Funding elevated (0.387%) — longs overheated"
+  }
 }
