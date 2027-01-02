@@ -1,16 +1,5 @@
 {
-  "updated_utc": "2027-01-01T21:42:01.544554+00:00",
-  "source": "CoinGecko",
-  "source_url": "https://www.coingecko.com/en/coins/bitcoin",
-  "data": {
-    "price": 48002,
-    "previous_close": 49344.27,
-    "change_24h": -1342.27,
-    "change_24h_percent": -2.72,
-    "high_24h": 49645,
-    "low_24h": 48697,
-    "volume_24h": 16801263133,
-    "mood_score": -4,
-    "mood_reason": "BTC down 2.72% in 24h"
-  }
+  "status": "DATA UNAVAILABLE",
+  "reason": "CoinGecko did not return BTC data",
+  "updated_utc": "2027-01-02T02:13:53.640170+00:00"
 }

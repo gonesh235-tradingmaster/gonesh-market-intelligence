@@ -1,9 +1,6 @@
 {
-  "updated_utc": "2027-01-01T21:42:01.544859+00:00",
+  "updated_utc": "2027-01-02T02:13:53.640371+00:00",
   "source": "CoinGecko Derivatives",
-  "open_interest": 5679271917.37,
-  "funding": {
-    "funding_rate": 0.0046,
-    "mark_price": 47907.38
-  }
+  "open_interest": null,
+  "funding": null
 }

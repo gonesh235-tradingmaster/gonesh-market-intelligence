@@ -1,8 +1,22 @@
 {
-  "updated_utc": "2027-01-01T21:42:02.592005+00:00",
+  "updated_utc": "2027-01-02T02:13:54.281557+00:00",
   "source": "RSS feeds",
   "count": 32,
   "items": [
+    {
+      "source": "MarketWatch",
+      "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "published": "Sat, 02 Jan 2027 01:16:00 GMT",
+      "ts": 1798852560
+    },
+    {
+      "source": "Investing Crypto",
+      "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
+      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
+      "published": "2027-01-01 22:47:16",
+      "ts": 1798843636
+    },
     {
       "source": "MarketWatch",
       "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -67,13 +81,6 @@
       "ts": 1798820053
     },
     {
-      "source": "MarketWatch",
-      "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "published": "Fri, 01 Jan 2027 16:01:00 GMT",
-      "ts": 1798819260
-    },
-    {
       "source": "Cointelegraph",
       "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
       "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -107,13 +114,6 @@
       "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "Fri, 01 Jan 2027 11:43:13 +0000",
       "ts": 1798803793
-    },
-    {
-      "source": "Investing Crypto",
-      "title": "Bitcoin pinned below $50k as 2027 heralds more rate pain",
-      "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-pinned-below-50k-as-2027-heralds-more-rate-pain-5109642",
-      "published": "2027-01-01 08:52:26",
-      "ts": 1798793546
     },
     {
       "source": "Investing Crypto",
